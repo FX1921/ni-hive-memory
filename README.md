@@ -52,8 +52,8 @@ See [`examples/`](examples/) for synthetic sample records.
 No dependencies — Python 3.9+ standard library only.
 
 ```bash
-git clone https://github.com/FX1921/agent-memory-record-validator.git
-cd agent-memory-record-validator
+git clone https://github.com/FX1921/ni-hive-memory.git
+cd ni-hive-memory
 python3 record_validator.py --selftest
 ```
 
@@ -67,7 +67,7 @@ its read/write scheduling from there:
 
 ```text
 Set up the shared project record from
-https://github.com/FX1921/agent-memory-record-validator :
+https://github.com/FX1921/ni-hive-memory :
 
 1. Clone the repository and run `python3 record_validator.py
    --selftest` to confirm the validator works.
